@@ -1,0 +1,38 @@
+name: An idea
+description: Something new, or a way to make an app better.
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - Plenty Talk
+        - Plenty Phone
+        - Plenty Messages
+        - Plenty Contacts
+        - Plenty Calendar
+        - Plenty Notes
+        - Plenty To Do
+        - Plenty Clock
+        - Plenty Calculator
+        - Plenty Voice Recorder
+        - Plenty Wallet
+        - Plenty Music
+        - Plenty Recipes
+        - Plenty Files
+        - Plenty Maps
+        - Plenty Connect (server or app)
+        - Restock
+        - Restock server
+        - The website or F-Droid repo
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What you'd like, and what it would help you do. A sketch or an example from another app is welcome.
+    validations:
+      required: true

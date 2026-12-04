@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Plenty Apps website
+    url: https://apps.plentysoftware.org/
+    about: What each app does, how to install, and the household server.
+  - name: Restock website
+    url: https://plentysoftware.org/restock/
+    about: Restock, its server and the shared prices.
