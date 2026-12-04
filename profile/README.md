@@ -2,7 +2,7 @@
 <h1 align="center">Plenty Software</h1>
 <p align="center"><b>Apps that stay yours.</b><br>Free, open-source apps for everyday life. No ads, no tracking, no accounts.<br>
 Your data stays on your phone, or on your household's own server.</p>
-<p align="center"><a href="https://plentysoftware.org/">plentysoftware.org</a> · <a href="https://apps.plentysoftware.org/">Plenty Apps</a> · <a href="https://plentysoftware.org/restock/">Restock</a> · <a href="https://apps.plentysoftware.org/credits/">Credits</a></p>
+<p align="center"><a href="https://plentysoftware.org/">plentysoftware.org</a> · <a href="https://apps.plentysoftware.org/">Plenty Apps</a> · <a href="https://plentysoftware.org/restock/">Restock</a> · <a href="https://apps.plentysoftware.org/help/">Help</a> · <a href="https://apps.plentysoftware.org/credits/">Credits</a></p>
 
 ## Plenty Apps
 
@@ -33,6 +33,15 @@ https://apps.plentysoftware.org/repo?fingerprint=DA44D65827E471D60B6237021C0DF36
 <td valign="top"><b><a href="https://plentysoftware.org/restock/">Restock</a></b>: a free grocery price tracker for Coles, Woolworths and Aldi, with
 shopping lists your household shares. Android, iPhone and iPad.<br>
 <sub><a href="https://github.com/plentysoftware/Restock">Restock</a> · <a href="https://github.com/plentysoftware/restock-server">Restock server</a> · <a href="https://github.com/plentysoftware/restock-prices">Shared prices</a></sub></td></tr></table>
+
+## Help
+
+Questions about the apps (backing up, moving to a new phone, sharing with family, Plenty Connect) are answered on
+[the help page](https://apps.plentysoftware.org/help/) and in each app's README. Running Plenty Connect? The
+[Plenty Connect guide](https://github.com/plentysoftware/plenty-connect/blob/main/docs/guide.md) covers it step by step.
+Restock has its [questions](https://github.com/plentysoftware/Restock#questions) and its
+[server guide](https://github.com/plentysoftware/restock-server#readme). Or email
+[support@plentysoftware.org](mailto:support@plentysoftware.org).
 
 ## Get involved
 
