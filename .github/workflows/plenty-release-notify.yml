@@ -1,0 +1,31 @@
+name: Tell F-Droid and the website
+# Shared by the Plenty Apps family's release workflows: after an app's release is published, its release.yml calls this
+# (a job with `uses: plentysoftware/.github/.github/workflows/plenty-release-notify.yml@main`), and this starts the
+# Plenty F-Droid repo's build (plenty-fdroid's repo.yml). When that build is done and live, repo.yml starts the
+# website's deploy (plentysoftware.org's deploy.yml) itself, so the order is always F-Droid first, then the website.
+# Little Joey, Refuel and Restock have their own F-Droid repos and don't use this.
+# Needs the org secret PLENTY_RELEASE_TOKEN: a fine-grained token with Actions read and write on plenty-fdroid and
+# plentysoftware.org only. The caller passes it on (secrets: PLENTY_RELEASE_TOKEN: ${{ secrets.PLENTY_RELEASE_TOKEN }}).
+# Run it by hand (Actions > Tell F-Droid and the website > Run workflow) to rebuild both without a release.
+on:
+  workflow_call:
+    secrets:
+      PLENTY_RELEASE_TOKEN:
+        required: false
+  workflow_dispatch:
+permissions: {}
+jobs:
+  fdroid:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Start the F-Droid repo's build (the website follows when it's done)
+        env:
+          GH_TOKEN: ${{ secrets.PLENTY_RELEASE_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::The PLENTY_RELEASE_TOKEN org secret isn't available to $GITHUB_REPOSITORY, so F-Droid and the website weren't told. They pick the release up on their own schedules, or run plenty-fdroid's repo.yml by hand."
+            exit 1
+          fi
+          gh workflow run repo.yml --repo plentysoftware/plenty-fdroid --ref main
+          echo "plenty-fdroid's repo.yml started; plentysoftware.org's deploy.yml follows when it's done."
